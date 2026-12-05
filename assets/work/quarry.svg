@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" font-family="'JetBrains Mono', ui-monospace, monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#061017"/>
+      <stop offset=".55" stop-color="#071018"/>
+      <stop offset="1" stop-color="#050A0F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".7" cy=".4" r=".62">
+      <stop offset="0" stop-color="#6FD3FF" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#6FD3FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0v64" fill="none" stroke="#6FD3FF" stroke-opacity=".06"/>
+    </pattern>
+    <pattern id="raster" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0v16" fill="none" stroke="#6FD3FF" stroke-opacity=".035"/>
+    </pattern>
+    <clipPath id="scope"><circle cx="1170" cy="540" r="330"/></clipPath>
+  </defs>
+
+  <rect width="1600" height="1200" fill="url(#bg)"/>
+  <rect width="1600" height="1200" fill="url(#grid)"/>
+  <rect width="1600" height="1200" fill="url(#raster)"/>
+  <rect width="1600" height="1200" fill="url(#glow)"/>
+
+  <g fill="#6FD3FF" font-size="17" letter-spacing="5">
+    <text x="80" y="92">FIG. 04 — AI-ASSISTED GEOSPATIAL ANALYSIS</text>
+    <text x="80" y="1134" fill-opacity=".55">PYTHON / FLASK / RASTER PIPELINE / LIVE DASHBOARD</text>
+  </g>
+  <g fill="#EDECF1" font-size="16" letter-spacing="3" fill-opacity=".5">
+    <text x="1520" y="92" text-anchor="end">QUARRY / FIELD TOOL</text>
+    <text x="1520" y="1134" text-anchor="end">2025</text>
+  </g>
+  <g stroke="#6FD3FF" stroke-opacity=".55" fill="none">
+    <path d="M80 132h56M80 132v56M1520 132h-56M1520 132v56M80 1068h56M80 1068v-56M1520 1068h-56M1520 1068v-56"/>
+  </g>
+
+  <g fill="#EDECF1">
+    <text x="76" y="352" font-family="'Satoshi', 'Helvetica Neue', sans-serif" font-size="150" font-weight="900" letter-spacing="-6">QUARRY</text>
+    <text x="76" y="482" font-family="'Satoshi', 'Helvetica Neue', sans-serif" font-size="150" font-weight="900" letter-spacing="-6">DEPTH</text>
+    <text x="76" y="612" font-family="'Satoshi', 'Helvetica Neue', sans-serif" font-size="150" font-weight="900" letter-spacing="-6">FINDER</text>
+  </g>
+  <text x="82" y="682" fill="#6FD3FF" font-size="19" letter-spacing="7">READ THE GROUND BEFORE YOU DIG</text>
+  <text x="82" y="748" fill="#EDECF1" fill-opacity=".55" font-size="21" font-family="'Satoshi', sans-serif">Raster data in. Excavation insight out.</text>
+  <text x="82" y="782" fill="#EDECF1" fill-opacity=".55" font-size="21" font-family="'Satoshi', sans-serif">A real-time depth model for field engineers.</text>
+
+  <g transform="translate(80 860)">
+    <rect width="720" height="2" fill="#6FD3FF" fill-opacity=".4"/>
+    <g fill="#EDECF1">
+      <text y="62" font-family="'Satoshi', sans-serif" font-size="58" font-weight="700" letter-spacing="-2">24.6<tspan font-size="26" fill="#6FD3FF">m</tspan></text>
+      <text y="94" fill-opacity=".5" font-size="14" letter-spacing="3">CURRENT DEPTH</text>
+      <text x="258" y="62" font-family="'Satoshi', sans-serif" font-size="58" font-weight="700" letter-spacing="-2">2.4<tspan font-size="26" fill="#6FD3FF">s</tspan></text>
+      <text x="258" y="94" fill-opacity=".5" font-size="14" letter-spacing="3">RASTER REFRESH</text>
+      <text x="540" y="62" font-family="'Satoshi', sans-serif" font-size="58" font-weight="700" letter-spacing="-2">01<tspan font-size="26" fill="#6FD3FF">DASH</tspan></text>
+      <text x="540" y="94" fill-opacity=".5" font-size="14" letter-spacing="3">ONE SOURCE OF TRUTH</text>
+    </g>
+  </g>
+
+  <g>
+    <circle cx="1170" cy="540" r="330" fill="#07121A" stroke="#6FD3FF" stroke-opacity=".22"/>
+    <g clip-path="url(#scope)">
+      <g fill="none" stroke="#6FD3FF">
+        <path d="M760 760c70-90 180-110 240-52 76 74 210 28 300-42 42-32 110-52 178-38" stroke-opacity=".15"/>
+        <path d="M780 800c80-88 170-104 226-56 82 70 196 28 292-40 44-32 108-54 180-40" stroke-opacity=".22"/>
+        <path d="M800 840c86-84 162-96 218-54 88 68 188 26 280-38 48-34 110-54 182-44" stroke-opacity=".3"/>
+        <path d="M820 880c92-80 154-92 208-50 92 64 184 24 272-36 50-32 110-52 180-46" stroke-opacity=".38"/>
+        <path d="M840 920c98-76 148-84 198-46 96 62 178 22 262-34 52-32 110-52 184-46" stroke-opacity=".48"/>
+        <path d="M860 960c104-70 140-76 188-42 100 58 174 20 254-32 54-32 112-50 182-46" stroke-opacity=".58"/>
+        <path d="M880 1000c108-66 134-70 178-40 104 54 168 20 244-28 56-32 114-50 186-48" stroke-opacity=".7"/>
+        <path d="M900 1040c112-62 128-64 168-36 108 48 164 14 236-26 58-32 116-50 184-48" stroke-opacity=".8"/>
+      </g>
+      <g stroke="#6FD3FF" stroke-opacity=".32">
+        <path d="M840 540h660M1170 210v660"/>
+        <circle cx="1170" cy="540" r="240" fill="none"/>
+        <circle cx="1170" cy="540" r="120" fill="none" stroke-dasharray="2 8"/>
+      </g>
+      <g fill="#6FD3FF">
+        <path d="M1170 440l44 76-44 76-44-76Z" fill-opacity=".16" stroke="#6FD3FF" stroke-width="2"/>
+        <circle cx="1170" cy="516" r="8"/>
+        <circle cx="1170" cy="516" r="24" fill="none" stroke-opacity=".5"/>
+      </g>
+      <g fill="#EDECF1" font-size="13" letter-spacing="2">
+        <text x="922" y="350">SECTOR A-12</text>
+        <text x="1300" y="800">BENCH 04</text>
+        <text x="1004" y="856" fill-opacity=".45">RASTER / 30m</text>
+      </g>
+      <path d="M1170 882v-70" stroke="#6FD3FF" stroke-width="2"/>
+      <path d="M1163 820l7-14 7 14" fill="none" stroke="#6FD3FF" stroke-width="2"/>
+    </g>
+    <g fill="#6FD3FF" font-size="14" letter-spacing="3">
+      <text x="1170" y="922" text-anchor="middle">DEPTH / 24.6m</text>
+    </g>
+    <g stroke="#6FD3FF" stroke-opacity=".55" fill="none">
+      <path d="M840 210h-28M1500 210h28M840 870h-28M1500 870h28"/>
+    </g>
+  </g>
+
+  <g fill="#6FD3FF" font-size="14" letter-spacing="4" fill-opacity=".6">
+    <text x="80" y="1032">INGEST</text>
+    <text x="204" y="1032">ANALYSE</text>
+    <text x="360" y="1032">VISUALISE</text>
+    <text x="556" y="1032">DECIDE</text>
+  </g>
+  <g fill="#EDECF1" font-size="14" letter-spacing="3" fill-opacity=".32">
+    <text x="1520" y="1032" text-anchor="end">TERRAIN AS A DATASET</text>
+  </g>
+</svg>

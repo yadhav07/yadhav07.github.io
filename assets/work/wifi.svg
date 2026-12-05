@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" font-family="'JetBrains Mono', ui-monospace, monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1006"/>
+      <stop offset=".55" stop-color="#080E06"/>
+      <stop offset="1" stop-color="#050804"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".7" cy=".4" r=".62">
+      <stop offset="0" stop-color="#C8FF4D" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#C8FF4D" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0v64" fill="none" stroke="#C8FF4D" stroke-opacity=".06"/>
+    </pattern>
+    <pattern id="micro" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M8 0H0v8" fill="none" stroke="#C8FF4D" stroke-opacity=".02"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="1200" fill="url(#bg)"/>
+  <rect width="1600" height="1200" fill="url(#grid)"/>
+  <rect width="1600" height="1200" fill="url(#micro)"/>
+  <rect width="1600" height="1200" fill="url(#glow)"/>
+
+  <g fill="#C8FF4D" font-size="17" letter-spacing="5">
+    <text x="80" y="92">FIG. 06 — WIFI PERFORMANCE CLASSIFIER</text>
+    <text x="80" y="1134" fill-opacity=".55">FLASK / SCIKIT-LEARN / GRADIENT BOOSTING / FEATURE ANALYSIS</text>
+  </g>
+  <g fill="#EDECF1" font-size="16" letter-spacing="3" fill-opacity=".5">
+    <text x="1520" y="92" text-anchor="end">SIGNAL / INTELLIGENCE</text>
+    <text x="1520" y="1134" text-anchor="end">2026</text>
+  </g>
+  <g stroke="#C8FF4D" stroke-opacity=".55" fill="none">
+    <path d="M80 132h56M80 132v56M1520 132h-56M1520 132v56M80 1068h56M80 1068v-56M1520 1068h-56M1520 1068v-56"/>
+  </g>
+
+  <g fill="#EDECF1">
+    <text x="76" y="326" font-family="'Satoshi', 'Helvetica Neue', sans-serif" font-size="168" font-weight="900" letter-spacing="-7">WIFI</text>
+    <text x="76" y="480" font-family="'Satoshi', 'Helvetica Neue', sans-serif" font-size="168" font-weight="900" letter-spacing="-7">SIGNAL IQ</text>
+  </g>
+  <text x="82" y="550" fill="#C8FF4D" font-size="19" letter-spacing="7">PREDICT BANDWIDTH BEFORE YOU STREAM</text>
+  <text x="82" y="616" fill="#EDECF1" fill-opacity=".55" font-size="21" font-family="'Satoshi', sans-serif">Read the room's signal fingerprint.</text>
+  <text x="82" y="650" fill="#EDECF1" fill-opacity=".55" font-size="21" font-family="'Satoshi', sans-serif">Classify the connection. Suggest the fix.</text>
+
+  <g transform="translate(80 740)">
+    <rect width="700" height="2" fill="#C8FF4D" fill-opacity=".4"/>
+    <g fill="#EDECF1">
+      <text y="64" font-family="'Satoshi', sans-serif" font-size="58" font-weight="700" letter-spacing="-2">3<tspan font-size="26" fill="#C8FF4D"> MODELS</tspan></text>
+      <text y="96" fill-opacity=".5" font-size="14" letter-spacing="3">GB / RF / LR COMPARED</text>
+      <text x="286" y="64" font-family="'Satoshi', sans-serif" font-size="58" font-weight="700" letter-spacing="-2">86.4<tspan font-size="26" fill="#C8FF4D">Mbps</tspan></text>
+      <text x="286" y="96" fill-opacity=".5" font-size="14" letter-spacing="3">PREDICTED SPEED</text>
+      <text x="590" y="64" font-family="'Satoshi', sans-serif" font-size="58" font-weight="700" letter-spacing="-2">LOW<tspan font-size="26" fill="#C8FF4D">/HIGH</tspan></text>
+      <text x="590" y="96" fill-opacity=".5" font-size="14" letter-spacing="3">ACTIONABLE ADVICE</text>
+    </g>
+  </g>
+
+  <g>
+    <circle cx="1188" cy="520" r="350" fill="#081006" stroke="#C8FF4D" stroke-opacity=".18"/>
+    <g fill="none" stroke="#C8FF4D">
+      <path d="M1188 854a334 334 0 0 1-236-98" stroke-opacity=".18"/>
+      <path d="M1188 820a300 300 0 0 1-212-88" stroke-opacity=".24"/>
+      <path d="M1188 786a266 266 0 0 1-188-78" stroke-opacity=".3"/>
+      <path d="M1188 752a232 232 0 0 1-164-68" stroke-opacity=".36"/>
+      <path d="M1188 718a198 198 0 0 1-140-58" stroke-opacity=".42"/>
+      <path d="M1188 684a164 164 0 0 1-116-48" stroke-opacity=".5"/>
+    </g>
+    <g transform="translate(1188 690)">
+      <circle r="14" fill="#C8FF4D"/>
+      <circle r="48" fill="none" stroke="#C8FF4D" stroke-opacity=".45"/>
+      <circle r="86" fill="none" stroke="#C8FF4D" stroke-opacity=".16" stroke-dasharray="2 8"/>
+    </g>
+    <g transform="translate(1150 380)">
+      <text text-anchor="middle" fill="#C8FF4D" font-size="14" letter-spacing="4">ROOM / H105</text>
+      <text y="72" text-anchor="middle" fill="#EDECF1" font-family="'Satoshi', sans-serif" font-size="82" font-weight="700">-45<tspan font-size="28" fill="#C8FF4D"> dBm</tspan></text>
+      <text y="108" text-anchor="middle" fill="#EDECF1" fill-opacity=".4" font-size="12" letter-spacing="3">SIGNAL STRENGTH</text>
+    </g>
+
+    <g transform="translate(920 980)" fill="#EDECF1" font-size="13" letter-spacing="2">
+      <rect width="536" height="1" fill="#C8FF4D" fill-opacity=".3"/>
+      <text y="34" fill-opacity=".45">RSSI</text>
+      <text x="128" y="34" fill-opacity=".45">NETWORKS</text>
+      <text x="272" y="34" fill-opacity=".45">DEVICES</text>
+      <text x="420" y="34" fill-opacity=".45">SPEED</text>
+      <text y="70" fill="#C8FF4D">-45</text>
+      <text x="128" y="70">15</text>
+      <text x="272" y="70">03</text>
+      <text x="420" y="70" fill="#C8FF4D">86.4</text>
+    </g>
+
+    <g stroke="#C8FF4D" stroke-opacity=".2">
+      <path d="M880 170h620M880 870h620" stroke-dasharray="2 8"/>
+    </g>
+    <g fill="#C8FF4D" font-size="13" letter-spacing="3" fill-opacity=".55">
+      <text x="880" y="156">SIGNAL FIELD / LIVE</text>
+      <text x="1500" y="156" text-anchor="end">3.2 GHz</text>
+    </g>
+  </g>
+
+  <g fill="#C8FF4D" font-size="14" letter-spacing="4" fill-opacity=".55">
+    <text x="80" y="1032">READ</text>
+    <text x="174" y="1032">PREDICT</text>
+    <text x="314" y="1032">COMPARE</text>
+    <text x="474" y="1032">OPTIMISE</text>
+  </g>
+  <g fill="#EDECF1" font-size="14" letter-spacing="3" fill-opacity=".32">
+    <text x="1520" y="1032" text-anchor="end">BANDWIDTH, EXPLAINED</text>
+  </g>
+</svg>

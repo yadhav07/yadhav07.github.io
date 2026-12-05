@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" font-family="'JetBrains Mono', ui-monospace, monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D0918"/>
+      <stop offset=".6" stop-color="#0A0713"/>
+      <stop offset="1" stop-color="#07050D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".35" cy=".4" r=".7">
+      <stop offset="0" stop-color="#B4A1FB" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#B4A1FB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0v64" fill="none" stroke="#B4A1FB" stroke-opacity=".055"/>
+    </pattern>
+    <pattern id="micro" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M8 0H0v8" fill="none" stroke="#B4A1FB" stroke-opacity=".018"/>
+    </pattern>
+    <filter id="soft"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+
+  <rect width="1600" height="1200" fill="url(#bg)"/>
+  <rect width="1600" height="1200" fill="url(#grid)"/>
+  <rect width="1600" height="1200" fill="url(#micro)"/>
+  <rect width="1600" height="1200" fill="url(#glow)"/>
+
+  <g fill="#B4A1FB" font-size="17" letter-spacing="5">
+    <text x="80" y="92">FIG. 02 — AUTONOMOUS ANOMALY INTELLIGENCE</text>
+    <text x="80" y="1134" fill-opacity=".55">LANGGRAPH SUPERVISOR / 5-LAYER PIPELINE / STREAMLIT</text>
+  </g>
+  <g fill="#EDECF1" font-size="16" letter-spacing="3" fill-opacity=".5">
+    <text x="1520" y="92" text-anchor="end">STATE / AUTONOMOUS</text>
+    <text x="1520" y="1134" text-anchor="end">2026</text>
+  </g>
+  <g stroke="#B4A1FB" stroke-opacity=".55" fill="none">
+    <path d="M80 132h56M80 132v56M1520 132h-56M1520 132v56M80 1068h56M80 1068v-56M1520 1068h-56M1520 1068v-56"/>
+  </g>
+
+  <text x="74" y="700" fill="#B4A1FB" fill-opacity=".12" font-family="'Satoshi', 'Helvetica Neue', sans-serif" font-size="760" font-weight="900" letter-spacing="-40">5</text>
+  <g fill="#EDECF1">
+    <text x="80" y="350" font-family="'Satoshi', 'Helvetica Neue', sans-serif" font-size="116" font-weight="900" letter-spacing="-4">ANOMALY</text>
+    <text x="80" y="470" font-family="'Satoshi', 'Helvetica Neue', sans-serif" font-size="116" font-weight="900" letter-spacing="-4">INTELLIGENCE</text>
+  </g>
+  <text x="84" y="536" fill="#B4A1FB" font-size="19" letter-spacing="7">FIVE LAYERS / ONE SUPERVISOR / ZERO BLIND SPOTS</text>
+
+  <g transform="translate(80 660)">
+    <rect width="660" height="252" fill="#0B0816" stroke="#B4A1FB" stroke-opacity=".22"/>
+    <g fill="#B4A1FB" font-size="14" letter-spacing="3">
+      <text x="28" y="38" fill-opacity=".55">ANOMALY SCORE / LIVE</text>
+      <text x="632" y="38" text-anchor="end">0.91</text>
+    </g>
+    <g stroke="#B4A1FB" stroke-opacity=".16">
+      <path d="M28 92h604M28 136h604M28 180h604M28 224h604"/>
+    </g>
+    <path d="M28 206 76 192 124 198 172 170 220 177 268 144 316 152 364 120 412 136 460 96 508 108 556 76 604 88 632 70" fill="none" stroke="#B4A1FB" stroke-width="2.5"/>
+    <path d="M28 206 76 192 124 198 172 170 220 177 268 144 316 152 364 120 412 136 460 96 508 108 556 76 604 88 632 70V244H28Z" fill="#B4A1FB" fill-opacity=".07"/>
+    <g fill="#FF8FB1">
+      <circle cx="412" cy="136" r="6"/><circle cx="556" cy="76" r="9"/><circle cx="604" cy="88" r="5"/>
+    </g>
+    <circle cx="556" cy="76" r="34" fill="none" stroke="#FF8FB1" stroke-opacity=".45"/>
+    <circle cx="556" cy="76" r="24" fill="#FF8FB1" fill-opacity=".1" filter="url(#soft)"/>
+  </g>
+
+  <g transform="translate(842 236)">
+    <g>
+      <rect width="676" height="104" fill="#0D0A1A" stroke="#B4A1FB" stroke-opacity=".2"/>
+      <rect width="6" height="104" fill="#B4A1FB"/>
+      <text x="30" y="42" fill="#B4A1FB" font-size="15" letter-spacing="3">01 / VALIDATION</text>
+      <text x="646" y="42" fill="#EDECF1" fill-opacity=".42" font-size="13" text-anchor="end">PII · NaN · SCHEMA</text>
+      <text x="30" y="78" fill="#EDECF1" fill-opacity=".62" font-size="15">Validate, mask, profile</text>
+    </g>
+    <g transform="translate(0 126)">
+      <rect width="676" height="104" fill="#0D0A1A" stroke="#B4A1FB" stroke-opacity=".2"/>
+      <rect width="6" height="104" fill="#B4A1FB" fill-opacity=".85"/>
+      <text x="30" y="42" fill="#B4A1FB" font-size="15" letter-spacing="3">02 / ANALYSIS</text>
+      <text x="646" y="42" fill="#EDECF1" fill-opacity=".42" font-size="13" text-anchor="end">EDA · FEATURE GATE</text>
+      <text x="30" y="78" fill="#EDECF1" fill-opacity=".62" font-size="15">Profile, engineer, self-repair</text>
+    </g>
+    <g transform="translate(0 252)">
+      <rect width="676" height="104" fill="#0D0A1A" stroke="#B4A1FB" stroke-opacity=".2"/>
+      <rect width="6" height="104" fill="#B4A1FB" fill-opacity=".7"/>
+      <text x="30" y="42" fill="#B4A1FB" font-size="15" letter-spacing="3">03 / MODELLING</text>
+      <text x="646" y="42" fill="#EDECF1" fill-opacity=".42" font-size="13" text-anchor="end">TABPFN · AUTOGLUON</text>
+      <text x="30" y="78" fill="#EDECF1" fill-opacity=".62" font-size="15">Route, cross-validate, score</text>
+    </g>
+    <g transform="translate(0 378)">
+      <rect width="676" height="104" fill="#0D0A1A" stroke="#B4A1FB" stroke-opacity=".2"/>
+      <rect width="6" height="104" fill="#B4A1FB" fill-opacity=".55"/>
+      <text x="30" y="42" fill="#B4A1FB" font-size="15" letter-spacing="3">04 / REPORTING</text>
+      <text x="646" y="42" fill="#EDECF1" fill-opacity=".42" font-size="13" text-anchor="end">SHAP · NARRATIVE</text>
+      <text x="30" y="78" fill="#EDECF1" fill-opacity=".62" font-size="15">Explain, narrate, export</text>
+    </g>
+    <g transform="translate(0 504)">
+      <rect width="676" height="104" fill="#0D0A1A" stroke="#B4A1FB" stroke-opacity=".2"/>
+      <rect width="6" height="104" fill="#B4A1FB" fill-opacity=".4"/>
+      <text x="30" y="42" fill="#B4A1FB" font-size="15" letter-spacing="3">05 / VERSIONING</text>
+      <text x="646" y="42" fill="#EDECF1" fill-opacity=".42" font-size="13" text-anchor="end">MLFLOW · DRIFT</text>
+      <text x="30" y="78" fill="#EDECF1" fill-opacity=".62" font-size="15">Lock lineage, watch drift</text>
+    </g>
+    <g stroke="#B4A1FB" stroke-opacity=".32">
+      <path d="M676 52h44V574h-44M720 574h28" fill="none" stroke-dasharray="4 8"/>
+    </g>
+    <g fill="#B4A1FB">
+      <circle cx="720" cy="52" r="5"/><circle cx="720" cy="182" r="5"/><circle cx="720" cy="308" r="5"/><circle cx="720" cy="434" r="5"/><circle cx="720" cy="560" r="5"/>
+    </g>
+  </g>
+
+  <g transform="translate(842 840)">
+    <rect width="676" height="68" fill="#B4A1FB"/>
+    <text x="24" y="43" fill="#0B0816" font-size="17" letter-spacing="4">AGENT DECISION → EXPLAINED IN PLAIN LANGUAGE</text>
+    <text x="650" y="43" fill="#0B0816" font-size="17" text-anchor="end">↗</text>
+  </g>
+
+  <g stroke="#B4A1FB" stroke-opacity=".14">
+    <path d="M790 190v864"/>
+  </g>
+  <g fill="#B4A1FB" font-size="14" letter-spacing="4" fill-opacity=".6">
+    <text x="80" y="972">SUPERVISOR</text>
+    <text x="260" y="972">SELF-REPAIR</text>
+    <text x="470" y="972">LINEAGE</text>
+  </g>
+</svg>

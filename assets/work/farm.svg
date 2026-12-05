@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" font-family="'JetBrains Mono', ui-monospace, monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07140C"/>
+      <stop offset=".55" stop-color="#091009"/>
+      <stop offset="1" stop-color="#070909"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".74" cy=".45" r=".55">
+      <stop offset="0" stop-color="#B8FF5C" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#B8FF5C" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0v64" fill="none" stroke="#B8FF5C" stroke-opacity=".065"/>
+    </pattern>
+    <pattern id="micro" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M8 0H0v8" fill="none" stroke="#B8FF5C" stroke-opacity=".02"/>
+    </pattern>
+    <clipPath id="panel"><rect x="942" y="196" width="558" height="838" rx="10"/></clipPath>
+  </defs>
+
+  <rect width="1600" height="1200" fill="url(#bg)"/>
+  <rect width="1600" height="1200" fill="url(#grid)"/>
+  <rect width="1600" height="1200" fill="url(#micro)"/>
+  <rect width="1600" height="1200" fill="url(#glow)"/>
+
+  <g fill="#B8FF5C" font-size="17" letter-spacing="5">
+    <text x="80" y="92">FIG. 01 — MULTI-MODAL FARM INTELLIGENCE</text>
+    <text x="80" y="1134" fill-opacity=".55">FIELD TELEMETRY / LEAF VISION / SKY VISION / LIVE ADVISORY</text>
+  </g>
+  <g fill="#EDECF1" font-size="16" letter-spacing="3" fill-opacity=".5">
+    <text x="1520" y="92" text-anchor="end">ERD 11.34 N / 77.72 E</text>
+    <text x="1520" y="1134" text-anchor="end">2026</text>
+  </g>
+
+  <g stroke="#B8FF5C" stroke-opacity=".55" fill="none">
+    <path d="M80 132h56M80 132v56M1520 132h-56M1520 132v56M80 1068h56M80 1068v-56M1520 1068h-56M1520 1068v-56"/>
+  </g>
+
+  <g fill="#EDECF1">
+    <text x="76" y="384" font-family="'Satoshi', 'Helvetica Neue', sans-serif" font-size="228" font-weight="900" letter-spacing="-10">FARM</text>
+    <text x="76" y="576" font-family="'Satoshi', 'Helvetica Neue', sans-serif" font-size="170" font-weight="900" letter-spacing="-8">ADVISORY</text>
+  </g>
+  <text x="82" y="650" fill="#B8FF5C" font-size="20" letter-spacing="8">PLATFORM / PYTHON · FLASK · PYTORCH</text>
+
+  <g transform="translate(80 748)">
+    <rect width="780" height="2" fill="#B8FF5C" fill-opacity=".35"/>
+    <g fill="#EDECF1">
+      <text y="74" font-family="'Satoshi', 'Helvetica Neue', sans-serif" font-size="68" font-weight="700" letter-spacing="-2">97.62<tspan font-size="30" fill="#B8FF5C">%</tspan></text>
+      <text y="112" fill-opacity=".55" font-size="15" letter-spacing="3">LEAF DISEASE ACCURACY</text>
+      <text x="270" y="74" font-family="'Satoshi', 'Helvetica Neue', sans-serif" font-size="68" font-weight="700" letter-spacing="-2">0.94<tspan font-size="30" fill="#B8FF5C"> F1</tspan></text>
+      <text x="270" y="112" fill-opacity=".55" font-size="15" letter-spacing="3">SENSOR TELEMETRY</text>
+      <text x="560" y="74" font-family="'Satoshi', 'Helvetica Neue', sans-serif" font-size="68" font-weight="700" letter-spacing="-2">84.9<tspan font-size="30" fill="#B8FF5C">%</tspan></text>
+      <text x="560" y="112" fill-opacity=".55" font-size="15" letter-spacing="3">WEATHER-STATE CNN</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="942" y="196" width="558" height="838" rx="10" fill="#0A130C" stroke="#B8FF5C" stroke-opacity=".3"/>
+    <g clip-path="url(#panel)">
+      <g stroke="#B8FF5C" stroke-opacity=".16" fill="none">
+        <circle cx="1221" cy="520" r="328" stroke-dasharray="2 12"/>
+        <circle cx="1221" cy="520" r="250" stroke-dasharray="2 9"/>
+        <circle cx="1221" cy="520" r="172"/>
+      </g>
+      <g stroke="#B8FF5C" stroke-opacity=".28">
+        <path d="M1221 192v656M893 520h656"/>
+        <path d="M988 287l466 466M1454 287L988 753" stroke-opacity=".09"/>
+      </g>
+      <g fill="#B8FF5C">
+        <circle cx="1221" cy="270" r="7"/><circle cx="1380" cy="360" r="5"/><circle cx="1450" cy="545" r="7"/>
+        <circle cx="1324" cy="716" r="5"/><circle cx="1120" cy="760" r="7"/><circle cx="998" cy="618" r="5"/>
+        <circle cx="990" cy="398" r="7"/><circle cx="1108" cy="330" r="5"/>
+      </g>
+      <g stroke="#B8FF5C" stroke-opacity=".4" stroke-dasharray="3 6">
+        <path d="M1221 270L1380 360 1450 545 1324 716 1120 760 998 618 990 398 1108 330Z" fill="none"/>
+      </g>
+      <g transform="translate(1221 520)">
+        <path d="M0-128C-84-74-121-10-96 66c17 52 65 79 96 79s79-27 96-79C121-10 84-74 0-128Z" fill="#B8FF5C" fill-opacity=".08" stroke="#B8FF5C" stroke-width="3"/>
+        <path d="M0-94v188M0-20l72-49M0 52l-68-46" fill="none" stroke="#B8FF5C" stroke-width="2.5" stroke-opacity=".72"/>
+      </g>
+      <g fill="#EDECF1" font-size="14" letter-spacing="2">
+        <rect x="966" y="884" width="150" height="120" fill="#070D08" stroke="#B8FF5C" stroke-opacity=".22"/>
+        <text x="982" y="918" fill-opacity=".5">SOIL</text>
+        <text x="982" y="962" font-size="34" font-family="'Satoshi', sans-serif" font-weight="700">65<tspan font-size="16" fill="#B8FF5C">%</tspan></text>
+        <rect x="1128" y="884" width="150" height="120" fill="#070D08" stroke="#B8FF5C" stroke-opacity=".22"/>
+        <text x="1144" y="918" fill-opacity=".5">TEMP</text>
+        <text x="1144" y="962" font-size="34" font-family="'Satoshi', sans-serif" font-weight="700">29.5<tspan font-size="16" fill="#B8FF5C">C</tspan></text>
+        <rect x="1290" y="884" width="186" height="120" fill="#B8FF5C"/>
+        <text x="1306" y="918" fill="#07140C" fill-opacity=".65">STATUS</text>
+        <text x="1306" y="964" font-size="26" fill="#07140C" font-family="'Satoshi', sans-serif" font-weight="700">ADVISORY</text>
+      </g>
+      <g transform="translate(964 222)">
+        <text fill="#B8FF5C" font-size="15" letter-spacing="4">LIVE FIELD LENS</text>
+        <circle cx="492" cy="-5" r="5" fill="#B8FF5C"/>
+      </g>
+    </g>
+  </g>
+
+  <g stroke="#B8FF5C" stroke-opacity=".2">
+    <path d="M900 196v838"/>
+  </g>
+
+  <g fill="none" stroke="#B8FF5C" stroke-opacity=".42">
+    <path d="M80 996h780"/>
+  </g>
+  <g fill="#B8FF5C" font-size="15" letter-spacing="4" fill-opacity=".72">
+    <text x="80" y="1032">SENSOR FUSION</text>
+    <text x="360" y="1032">LEAF VISION</text>
+    <text x="640" y="1032">SKY VISION</text>
+  </g>
+  <g fill="#EDECF1" font-size="15" letter-spacing="3" fill-opacity=".38">
+    <text x="1520" y="1032" text-anchor="end">ONE READING → RANKED FIELD ACTIONS</text>
+  </g>
+</svg>

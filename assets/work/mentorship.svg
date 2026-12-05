@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" font-family="'JetBrains Mono', ui-monospace, monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#120A12"/>
+      <stop offset=".55" stop-color="#100811"/>
+      <stop offset="1" stop-color="#08050A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".58" cy=".48" r=".62">
+      <stop offset="0" stop-color="#FF8FB1" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#FF8FB1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0v64" fill="none" stroke="#FF8FB1" stroke-opacity=".06"/>
+    </pattern>
+    <pattern id="micro" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M8 0H0v8" fill="none" stroke="#FF8FB1" stroke-opacity=".022"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="1200" fill="url(#bg)"/>
+  <rect width="1600" height="1200" fill="url(#grid)"/>
+  <rect width="1600" height="1200" fill="url(#micro)"/>
+  <rect width="1600" height="1200" fill="url(#glow)"/>
+
+  <g fill="#FF8FB1" font-size="17" letter-spacing="5">
+    <text x="80" y="92">FIG. 05 — PROFESSIONAL NETWORKING PLATFORM</text>
+    <text x="80" y="1134" fill-opacity=".55">STUDENTS / RETIRED EXPERTS / GUIDED CONVERSATIONS</text>
+  </g>
+  <g fill="#EDECF1" font-size="16" letter-spacing="3" fill-opacity=".5">
+    <text x="1520" y="92" text-anchor="end">MERN / 2025</text>
+    <text x="1520" y="1134" text-anchor="end">PEOPLE / PURPOSE</text>
+  </g>
+  <g stroke="#FF8FB1" stroke-opacity=".55" fill="none">
+    <path d="M80 132h56M80 132v56M1520 132h-56M1520 132v56M80 1068h56M80 1068v-56M1520 1068h-56M1520 1068v-56"/>
+  </g>
+
+  <g fill="#EDECF1">
+    <text x="76" y="354" font-family="'Satoshi', 'Helvetica Neue', sans-serif" font-size="142" font-weight="900" letter-spacing="-6">MENTOR</text>
+    <text x="76" y="484" font-family="'Satoshi', 'Helvetica Neue', sans-serif" font-size="142" font-weight="900" letter-spacing="-6">SHIP</text>
+  </g>
+  <text x="82" y="554" fill="#FF8FB1" font-size="19" letter-spacing="7">EXPERIENCE, MADE ACCESSIBLE</text>
+  <text x="82" y="620" fill="#EDECF1" fill-opacity=".55" font-size="21" font-family="'Satoshi', sans-serif">A portal that connects students with</text>
+  <text x="82" y="654" fill="#EDECF1" fill-opacity=".55" font-size="21" font-family="'Satoshi', sans-serif">retired industry experts.</text>
+
+  <g transform="translate(80 740)">
+    <rect width="660" height="2" fill="#FF8FB1" fill-opacity=".4"/>
+    <g fill="#EDECF1">
+      <text y="64" font-family="'Satoshi', sans-serif" font-size="58" font-weight="700" letter-spacing="-2">1:1</text>
+      <text y="96" fill-opacity=".5" font-size="14" letter-spacing="3">MENTOR MATCHES</text>
+      <text x="246" y="64" font-family="'Satoshi', sans-serif" font-size="58" font-weight="700" letter-spacing="-2">JWT</text>
+      <text x="246" y="96" fill-opacity=".5" font-size="14" letter-spacing="3">SECURE PROFILES</text>
+      <text x="520" y="64" font-family="'Satoshi', sans-serif" font-size="58" font-weight="700" letter-spacing="-2">2<tspan font-size="26" fill="#FF8FB1">SIDES</tspan></text>
+      <text x="520" y="96" fill-opacity=".5" font-size="14" letter-spacing="3">ONE CONVERSATION</text>
+    </g>
+  </g>
+
+  <g>
+    <g stroke="#FF8FB1" stroke-opacity=".22">
+      <path d="M1010 370 1180 290 1350 370 1440 540 1350 710 1180 790 1010 710 920 540Z" fill="none" stroke-dasharray="3 7"/>
+      <path d="M1010 370 1180 540 1350 370M1010 710 1180 540 1350 710M920 540 1180 540 1440 540"/>
+      <path d="M1180 290v-80M1180 790v80" stroke-opacity=".12"/>
+    </g>
+    <g fill="#150C16" stroke="#FF8FB1" stroke-opacity=".5">
+      <circle cx="1180" cy="290" r="46"/>
+      <circle cx="1350" cy="370" r="30"/>
+      <circle cx="1440" cy="540" r="36"/>
+      <circle cx="1350" cy="710" r="30"/>
+      <circle cx="1180" cy="790" r="46"/>
+      <circle cx="1010" cy="710" r="30"/>
+      <circle cx="920" cy="540" r="36"/>
+      <circle cx="1010" cy="370" r="30"/>
+    </g>
+    <g fill="#FF8FB1">
+      <circle cx="1180" cy="290" r="6"/><circle cx="1350" cy="370" r="5"/><circle cx="1440" cy="540" r="6"/>
+      <circle cx="1350" cy="710" r="5"/><circle cx="1180" cy="790" r="6"/><circle cx="1010" cy="710" r="5"/>
+      <circle cx="920" cy="540" r="6"/><circle cx="1010" cy="370" r="5"/>
+    </g>
+    <g>
+      <circle cx="1180" cy="540" r="104" fill="#0E0710" stroke="#FF8FB1" stroke-width="2"/>
+      <circle cx="1180" cy="540" r="92" fill="none" stroke="#FF8FB1" stroke-opacity=".3" stroke-dasharray="2 8"/>
+      <circle cx="1180" cy="508" r="28" fill="#FF8FB1" fill-opacity=".9"/>
+      <path d="M1130 604c0-34 22-54 50-54s50 20 50 54" fill="#FF8FB1" fill-opacity=".65"/>
+      <text x="1180" y="684" fill="#EDECF1" font-size="14" letter-spacing="4" text-anchor="middle">THE MATCH</text>
+    </g>
+    <g fill="#EDECF1" font-size="13" letter-spacing="2">
+      <text x="1180" y="230" text-anchor="middle">MENTOR</text>
+      <text x="1180" y="862" text-anchor="middle">MENTEE</text>
+      <text x="920" y="510" text-anchor="middle" fill-opacity=".4">DOMAIN</text>
+      <text x="1440" y="510" text-anchor="middle" fill-opacity=".4">GOAL</text>
+    </g>
+  </g>
+
+  <g transform="translate(80 910)">
+    <rect width="1140" height="96" fill="#0E0710" stroke="#FF8FB1" stroke-opacity=".18"/>
+    <g transform="translate(22 22)">
+      <circle cx="26" cy="26" r="26" fill="#FF8FB1" fill-opacity=".85"/>
+      <text x="26" y="32" text-anchor="middle" fill="#120A12" font-size="16" font-weight="700">A</text>
+      <text x="74" y="22" fill="#EDECF1" font-size="17" font-family="'Satoshi', sans-serif" font-weight="600">Retired expert</text>
+      <text x="74" y="44" fill="#EDECF1" fill-opacity=".45" font-size="12" letter-spacing="2">20+ YEARS / INDUSTRY</text>
+    </g>
+    <g transform="translate(530 22)">
+      <circle cx="26" cy="26" r="26" fill="#FF8FB1" fill-opacity=".4"/>
+      <text x="26" y="32" text-anchor="middle" fill="#EDECF1" font-size="16" font-weight="700">B</text>
+      <text x="74" y="22" fill="#EDECF1" font-size="17" font-family="'Satoshi', sans-serif" font-weight="600">Computer science student</text>
+      <text x="74" y="44" fill="#EDECF1" fill-opacity=".45" font-size="12" letter-spacing="2">CURIOUS / BUILDING</text>
+    </g>
+    <g transform="translate(1044 26)">
+      <rect width="72" height="44" rx="22" fill="#FF8FB1"/>
+      <text x="36" y="28" text-anchor="middle" fill="#120A12" font-size="13" letter-spacing="2">CONNECT</text>
+    </g>
+  </g>
+
+  <g fill="#FF8FB1" font-size="14" letter-spacing="4" fill-opacity=".55">
+    <text x="80" y="1032">PROFILE</text>
+    <text x="200" y="1032">MATCH</text>
+    <text x="322" y="1032">CONVERSATION</text>
+    <text x="532" y="1032">GROWTH</text>
+  </g>
+</svg>
