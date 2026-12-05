@@ -48,7 +48,7 @@
   --surface-2: #1a1426;
   --ink: #edeff1;
   --ink-dim: rgba(237, 236, 241, 0.64);
-  --ink-faint: rgba(237, 236, 241, 0.4);
+  --ink-faint: rgba(237, 236, 241, 0.5);
   --line: rgba(237, 236, 241, 0.13);
   --line-strong: rgba(237, 236, 241, 0.28);
   --acid: #c8ff4d;
@@ -234,12 +234,12 @@ html {
   display: none;
 }
 @media (pointer: fine) and (hover: hover) {
-  body,
-  a,
-  button {
+  html.has-cursor body,
+  html.has-cursor a,
+  html.has-cursor button {
     cursor: none;
   }
-  .cursor {
+  html.has-cursor .cursor {
     display: block;
     position: fixed;
     top: 0;
@@ -1977,7 +1977,7 @@ main {
 }
 
 /* ---------- reveal ---------- */
-.js [data-reveal] {
+.reveal-ready [data-reveal] {
   opacity: 0;
   transform: translateY(26px);
   transition:
@@ -1985,7 +1985,7 @@ main {
     transform 0.9s var(--ease);
   transition-delay: var(--reveal-delay, 0ms);
 }
-.js [data-reveal].is-in {
+.reveal-ready [data-reveal].is-in {
   opacity: 1;
   transform: none;
 }
@@ -2550,11 +2550,10 @@ main {
   button {
     cursor: auto;
   }
-  .js [data-reveal] {
+  .reveal-ready [data-reveal] {
     opacity: 1;
     transform: none;
-  }
-}
+  }}
 
 /* ---------- print ---------- */
 @media print {

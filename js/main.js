@@ -280,6 +280,7 @@
     document.addEventListener("pointerup", () => cursor.classList.remove("is-down"));
 
     cursor.style.opacity = "0";
+    root.classList.add("has-cursor");
     render();
     if (raf) {
       // keep reference for cleanup on pagehide (not strictly needed)
@@ -352,6 +353,7 @@
   if (reduceMotion || !("IntersectionObserver" in window)) {
     revealEls.forEach((el) => el.classList.add("is-in"));
   } else {
+    root.classList.add("reveal-ready");
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
